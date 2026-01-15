@@ -1,0 +1,167 @@
+/* Базові скидання */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --color-cream: #F5F5DC;
+    --color-brown: #5D4037;
+    --color-taupe: #BFA89E;
+    --color-gold: #D4AF37;
+    --color-white: #FFFFFF;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--color-brown);
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Загальний стиль блоків */
+.block {
+    padding: 25px;
+    border: 1px solid var(--color-brown);
+}
+
+/* Кольори згідно з Варіантом 5 */
+.block-1, .block-7 {
+    background-color: var(--color-brown);
+}
+
+.block-2, .block-5 {
+    background-color: var(--color-taupe);
+}
+
+.block-3, .block-6 {
+    background-color: var(--color-cream);
+}
+
+.block-4 {
+    background-color: var(--color-white);
+}
+
+/* ХЕЙДЕР: Текст зліва */
+.block-1 {
+    height: 80px;
+    display: flex;
+    align-items: center;
+    padding-left: 40px;
+}
+
+    .block-1 h1 {
+        color: var(--color-gold);
+        font-family: 'Playfair Display', serif;
+        font-size: 1.8rem;
+    }
+
+/* ФУТЕР: Текст справа */
+.block-7 {
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end; /* Вирівнювання вправо */
+    padding-right: 40px;
+}
+
+    .block-7 h2 {
+        color: var(--color-gold);
+        font-family: 'Playfair Display', serif;
+        font-size: 1.5rem;
+    }
+
+/* ЛОГІКА FLEXBOX */
+.main-content {
+    display: flex;
+    flex: 1;
+}
+
+.block-2 {
+    flex: 0 0 250px; /* Фіксована ширина лівої панелі */
+}
+
+.right-wrapper {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.block-3 {
+    height: 60px;
+    display: flex;
+    align-items: center;
+    flex: 0 0 auto;
+}
+
+.bottom-inner {
+    display: flex;
+    flex: 1;
+}
+
+.center-col {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.block-4 {
+    flex: 1;
+    padding: 40px;
+}
+
+    .block-4 h2 {
+        margin-bottom: 20px;
+    }
+
+.block-6 {
+    height: 70px;
+    display: flex;
+    align-items: center;
+    flex: 0 0 auto;
+}
+
+.block-5 {
+    flex: 0 0 250px; /* Фіксована ширина правої панелі */
+}
+
+/* ВКАЗІВНИК ВЕРСТКИ (зліва внизу) */
+.version-label {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    background-color: #cedef2;
+    padding: 8px 15px;
+    border: 1px solid #000;
+    font-weight: bold;
+    font-size: 14px;
+    z-index: 100;
+    pointer-events: none;
+}
+
+/* НАВІГАЦІЯ */
+.nav-content p {
+    font-weight: bold;
+    margin-bottom: 15px;
+    font-size: 0.9rem;
+}
+
+.nav-content ul {
+    list-style: none;
+}
+
+.nav-content li {
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(93, 64, 55, 0.2);
+}
+
+.nav-content a {
+    text-decoration: none;
+    color: var(--color-brown);
+    font-weight: 600;
+}
